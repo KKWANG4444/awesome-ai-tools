@@ -404,6 +404,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
 
 
+- [reel2text](https://reel2text.com) - Convert public Instagram Reels and videos into clean, copy-ready text transcripts. No login required; supports TXT, SRT, and VTT export.
 ### Animation
 
 ## Audio
